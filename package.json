@@ -1,0 +1,54 @@
+{
+  "name": "ruleforge-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.Dreamt-Deer-Waking-Fish/ruleforge-mcp",
+  "description": "MCP server & CLI that audits .cursor/rules, CLAUDE.md, AGENTS.md, and mcp.json for contradictions, token bloat, missing guardrails, and leaked secrets.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "ruleforge-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp.git"
+  },
+  "homepage": "https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cursor-rules",
+    "claude-md",
+    "agents-md",
+    "ai-coding",
+    "linter",
+    "guardrails",
+    "devtools"
+  ],
+  "author": "NovaDev Studio",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.17",
+    "typescript": "^5.8.3"
+  }
+}

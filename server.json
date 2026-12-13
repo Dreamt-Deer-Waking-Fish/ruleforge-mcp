@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Dreamt-Deer-Waking-Fish/ruleforge-mcp",
+  "description": "Audit .cursor/rules, CLAUDE.md, AGENTS.md, and mcp.json for rule conflicts, token bloat, missing guardrails, and secret leaks.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ruleforge-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

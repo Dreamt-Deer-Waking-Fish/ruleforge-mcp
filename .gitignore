@@ -1,0 +1,5 @@
+node_modules/
+dist/
+pro-pack-staging/
+.DS_Store
+*.log
