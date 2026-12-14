@@ -1,5 +1,7 @@
 # RuleForge MCP (`ruleforge-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dreamt-deer-waking-fish-ruleforge-mcp-aaddfd8c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dreamt-deer-waking-fish-ruleforge-mcp-aaddfd8c)
+
 **Audit `.cursor/rules`, `CLAUDE.md`, `AGENTS.md`, and `mcp.json` for contradictory directives, token bloat, missing security/verification guardrails, broken `.mdc` frontmatter, and leaked secrets.**
 
 ![RuleForge 2026 Production AI Engineering Kit](./assets/cover_ruleforge_ai_kit.png)
